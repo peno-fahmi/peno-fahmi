@@ -1,13 +1,17 @@
-Hai semua! 
+<div align="center">
 
-Gimana kabarnya? Kenalin, saya si **"professional copy paster"**. Aing suka banget gabungin ide kreatif sama solusi praktis. Intinya, saya siap bantu kamu dengan sentuhan "copy-paste profesional" biar kerjaan makin efisien! Wkwkwk
+### Hay...
 
----
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=peno-fahmi&theme=tokyonight)](https://git.io/streak-stats)
+Creator of [**@elhalc8n**](https://github.com/elhalc8n)
 
-### Ngopi Bareng Virtual Yuk!
-Yuk ngobrol atau sekadar say 'hi' di sini:
+[LinkedIn](https://www.linkedin.com/in/peno-fahmi-888603294) · [Email](mailto:penofahmi@gmail.com) · [Instagram](https://instagram.com/fahmi.peno)
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/fahmi.peno)
+<br />
 
-<img src="https://media.giphy.com/media/LmNwrBheYKEE90ZsJv/giphy.gif" width="50" />
+<img src="https://streak-stats.demolab.com?user=penofahmi&theme=transparent&hide_border=true" height="150" alt="GitHub Streak" />
+
+<br />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=penofahmi&theme=transparent" alt="Profile Summary" />
+
+</div>
